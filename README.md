@@ -1,0 +1,1 @@
+# nordic-offshore-fabric-platform
